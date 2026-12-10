@@ -6,7 +6,7 @@
 
 I am interested in what comes after the Transformer era: architectures that are not shaped by von Neumann hardware.
 
-<sub>Seoul · Python · Go · HTM / SDR / predictive architectures · LLM internals</sub>
+<sub>Department of Artificial Intelligence · Seoul · Python · Go · HTM / SDR / predictive architectures · LLM internals</sub>
 
 </div>
 
@@ -14,7 +14,7 @@ I am interested in what comes after the Transformer era: architectures that are 
 
 ## Why I build
 
-I got into AI in high school. In my first year I read the *Life 1.0 / 2.0 / 3.0* framing in Max Tegmark's **Life 3.0** and picked up a habit I still use: read the past to read the future. Books turned into an entrance exam, the entrance exam turned into an AI program, and once I was inside I went back and walked the field's history in order. The first models that learned to filter noise instead of having it hand-coded. The algorithm era. Rule-based systems. Then LLMs, and the architectures Yann LeCun keeps pushing, JEPA among them.
+I got into AI in high school. In my first year I read the *Life 1.0 / 2.0 / 3.0* framing in Max Tegmark's **Life 3.0** and picked up a habit I still use: read the past to read the future. Books turned into an entrance exam, the entrance exam turned into the **Department of Artificial Intelligence**, and once I was inside I went back and walked the field's history in order. The first models that learned to filter noise instead of having it hand-coded. The algorithm era. Rule-based systems. Then LLMs, and the architectures Yann LeCun keeps pushing, JEPA among them.
 
 The more I studied LLMs, the more interesting and the more unsatisfying they became. They are brilliant, and they are also a compromise: a structure shaped by von Neumann machines and GPU memory hierarchies rather than by how a mind could actually work. Most of what I build now sits on that question.
 
