@@ -69,6 +69,7 @@ A short project I took on because the failure was interesting: a QR module photo
 - **Module-space reconstruction** instead of image upscaling: rectify the projective distortion, estimate the point-spread function, solve for module values, restore the known function patterns
 - **Restoration** with Richardson-Lucy over a PSF sweep plus a module-space binary MAP solver
 - **Verification is the gate**: a payload is reported only when the Reed-Solomon checksum passes, so nothing is guessed silently
+- **Result**: recovers 95 of 120 synthetic degradation cases where stock zxing-cpp manages 31 and a Lanczos-upscale retry manages 74, at a 0.01 s median
 - **Search with early exit** across geometry seeds, version hypotheses, restoration parameters, and ECC/mask combinations
 - **Offline by default** with a CLI, Python API, GUI, and Windows drag-and-drop launchers, plus hardened I/O for untrusted files
 
