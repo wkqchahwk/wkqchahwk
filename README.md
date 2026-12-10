@@ -46,16 +46,18 @@ An attempt to build memory the way cortex, thalamus, and hippocampus are organis
 - **Confidence-gated compute**: strong prediction takes the fast path, surprise wakes clusters and forces re-planning
 - **Cortical language regions** sketched after Wernicke and Broca, with executive regions setting compute budget and arbitrating plans
 
-### [double-loop-harness](https://github.com/wkqchahwk/double-loop-harness) · Dual-loop trading research harness
-`Python`
+### [quant-harness](https://github.com/wkqchahwk/quant-harness) · Quant trading harness (experimental)
+`Python` · public docs, private implementation
 
-The other half of the same belief: if a system cannot be operated, it has not been understood. A core strategy loop and a tactical loop run on one account, against real exchange mechanics, with everything audit-ready.
+Built like infrastructure rather than a script: two strategy loops on one account, one append-only ledger, exchange reconciliation, and risk gating tied to evidence. It is still experimental and runs on a demo account.
 
-- **Two loops, one ledger**: 4-hour core rebalancing and short-horizon tactical exits write into a single append-only P&L ledger
-- **Market intelligence layer** over funding, open interest, derivative metrics, and macro series, with fast-intel modes gating how much the model layer may influence decisions
-- **Provider-agnostic LLM use**, so reasoning is a module rather than a hard dependency
-- **Auditable operations**: fill-quality tracking, exchange reconciliation, and a ledger report CLI
-- **Real deploy paths**: Windows launchers, Docker Compose with per-cache volumes, Ubuntu atomic release with rollback, and a Cloudflare container worker for observation runs
+- **Two loops, one book**: a 4-hour core loop and an intraday tactical loop share one broker, one risk gate, and one ledger
+- **Ledger first**: every trade is stored as confirmed, estimated, or model, and only confirmed fills count as evidence for increasing budget
+- **Evidence-gated allocation**: per-direction budget with trial sizing and blocks, never blending simulated results into real ones
+- **Limits as code**: 3x total notional, 1.5x per side, and fail-closed behaviour when reconciliation or quotes degrade
+- **Real operations**: atomic Ubuntu releases with automatic rollback, Docker Compose with per-cache volumes, and an observation-only container deployment
+
+Strategy definitions, signal research, and audit reports stay in a private repository.
 
 ---
 
