@@ -20,7 +20,7 @@ I build AI systems end to end: the agent harness that runs the tools, the LLM in
 
 **Cognitive architectures.** Systems that predict, spend compute on surprise, and consolidate what they learn: HTM cortical clusters, sparse distributed representations, a thalamic sparse global workspace, hippocampal replay, and reservoir-based long-range routing.
 
-**Operations.** Test harnesses that run green before every checkpoint, append-only ledgers, and real deployment paths on Windows, Docker Compose, and Ubuntu systemd.
+**Operations.** Test harnesses that must run green before every checkpoint, append-only ledgers, and real deployment paths on Windows, Docker Compose, and Ubuntu systemd.
 
 ---
 
@@ -38,15 +38,22 @@ A research-grade MVP of an HTM-first predictive architecture, built to be measur
 - **Thalamic sparse global workspace** with surprise-based gating, plus **IP-ESN white-matter routing** for long-range dynamics
 - **Confidence-gated compute**: high HTM prediction confidence takes the fast path; surprise wakes clusters, triggers completion, and re-plans
 
-### [cyberst](https://github.com/wkqchahwk/cyberst) · AI-native security automation
-`Go` · built on the open-source CyberStrikeAI platform
+### [double-loop-harness](https://github.com/wkqchahwk/double-loop-harness) · Dual-loop trading research harness
+`Python`
 
-I run and extend a customized build of an agent-driven security testing platform: 100+ tool recipes, MCP transports (HTTP / stdio / SSE) with federation, role- and skill-based agents, and knowledge retrieval wired into the decision loop. My work here is the customization, integration, and agent configuration layer on top of upstream.
+A production-shaped harness that runs a core strategy loop and a tactical loop on one account, built like an engine rather than a script.
 
-### GQOH · Double-loop strategy harness
-`Python` · private
+- **Two loops, one ledger**: 4-hour core rebalancing and short-horizon tactical exits both write into a single append-only P&L ledger
+- **Market intelligence layer** over funding, open interest, derivative metrics, and macro series, with fast-intel modes (`observe` / `shadow` / `demo`) gating LLM influence
+- **Provider-agnostic LLM use**, so market reasoning is a module rather than a hard dependency
+- **Auditable operations**: fill-quality tracking, exchange reconciliation status, and `harness.ledger_report`
+- **Real deploy paths**: Windows launchers, Docker Compose with per-cache volumes, Ubuntu atomic release with rollback, and a Cloudflare container worker for observation-only runs
 
-A production-shaped harness that runs a core strategy loop and a tactical loop against a live exchange sandbox: LLM-assisted market intelligence, allocation policy, an append-only PnL ledger with fill-quality and reconciliation checks, Telegram alerting, and a 100+ test suite that must stay green across checkpoints.
+---
+
+## Also building
+
+- **Agentic security testing** (private) — a customized CyberStrikeAI build: MCP tool federation across HTTP / stdio / SSE, role- and skill-based agents, and knowledge retrieval wired into the decision loop.
 
 ---
 
