@@ -61,6 +61,19 @@ Strategy definitions, signal research, and audit reports stay in a private repos
 
 ---
 
+### [qr-revive](https://github.com/wkqchahwk/qr-revive) · Recovering QR payloads from photographs that decoders give up on
+`Python`
+
+A short project I took on because the failure was interesting: a QR module photographed two pixels wide is a sampling problem, not an image-quality problem, so upscaling cannot fix it and super-resolution invents edges that break the error correction.
+
+- **Module-space reconstruction** instead of image upscaling: rectify the projective distortion, estimate the point-spread function, solve for module values, restore the known function patterns
+- **Restoration** with Richardson-Lucy over a PSF sweep plus a module-space binary MAP solver
+- **Verification is the gate**: a payload is reported only when the Reed-Solomon checksum passes, so nothing is guessed silently
+- **Search with early exit** across geometry seeds, version hypotheses, restoration parameters, and ECC/mask combinations
+- **Offline by default** with a CLI, Python API, GUI, and Windows drag-and-drop launchers, plus hardened I/O for untrusted files
+
+---
+
 ## Also building
 
 - **Agentic security testing** (private): a customized CyberStrikeAI build with MCP tool federation, role- and skill-based agents, and knowledge retrieval inside the decision loop.
