@@ -28,7 +28,7 @@ I also care about the substrate itself. Brains, and how to actually understand t
 
 - **Next-generation architectures.** HTM, sparse distributed representations, predictive and energy-based ideas, implemented and measured instead of admired.
 - **LLM internals and the systems around them.** Local inference, embedding pipelines, agent harnesses, MCP tooling, evaluation loops.
-- **Brain-first study tools.** Interactive material for learning neuroanatomy and function, because the architecture question is a neuroscience question too. See [neuroatlas-viewer](https://github.com/wkqchahwk/neuroatlas-viewer).
+- **Brain-first study tools.** Interactive material for learning neuroanatomy and function, because the architecture question is a neuroscience question too.
 - **Operations.** Ledgers, reconciliation, deploy paths. A model that only runs in a notebook has not been tested.
 
 ---
