@@ -28,7 +28,7 @@ I also care about the substrate itself. Brains, and how to actually understand t
 
 - **Next-generation architectures.** HTM, sparse distributed representations, predictive and energy-based ideas, implemented and measured instead of admired.
 - **LLM internals and the systems around them.** Local inference, embedding pipelines, agent harnesses, MCP tooling, evaluation loops.
-- **Brain-first study tools.** Interactive material for learning neuroanatomy and function, because the architecture question is a neuroscience question too.
+- **Brain-first study tools.** Interactive material for learning neuroanatomy and function, because the architecture question is a neuroscience question too. Shipped as [neuroatlas-viewer](https://github.com/wkqchahwk/neuroatlas-viewer).
 - **Operations.** Ledgers, reconciliation, deploy paths. A model that only runs in a notebook has not been tested.
 
 ---
@@ -75,22 +75,9 @@ A short project I took on because the failure was interesting: a QR module photo
 
 ---
 
-### [neuroatlas-viewer](https://github.com/wkqchahwk/neuroatlas-viewer) · 3D neuroanatomy in the browser
-`JavaScript` · [live demo](https://wkqchahwk.github.io/neuroatlas-viewer/)
-
-A viewer for one real postmortem sample, built because reading about the arousal network in text was not enough for me to actually understand it.
-
-- **Single-sample truth instead of a painted average**: 16 regions of the EXC001 arousal network in their original coordinate space, not a smoothed group template
-- **Korean-first UI, English-friendly search**: Korean and English structure names both resolve, since the learner is usually reading English papers
-- **Static WebGL viewer**: no accounts, no backend, opens in the browser; tests check the data files the page actually loads
-- **Honest scope**: single sample, small original labels, no MRI cross-sections yet, educational use only and not validated for clinical use
-
----
-
 ## Also building
 
 - **Agentic security testing** (private): a customized CyberStrikeAI build with MCP tool federation, role- and skill-based agents, and knowledge retrieval inside the decision loop.
-- **A brain study site**: interactive material I built for learning brain structure and function, moving from local files to public.
 
 ---
 
